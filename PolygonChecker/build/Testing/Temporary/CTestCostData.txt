@@ -1,0 +1,3 @@
+FourPointTests.ParallelogramNotRectangle 1 0.00604558
+TriangleTypeTests.ValidEquilateralTriangle 1 0.00579267
+---

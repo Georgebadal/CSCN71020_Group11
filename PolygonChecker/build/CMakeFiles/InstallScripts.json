@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/enzonj/Documents/Github Class/CSCN71020_P1/CSCN71020_Group11/PolygonChecker/build/cmake_install.cmake",
+		"/Users/enzonj/Documents/Github Class/CSCN71020_P1/CSCN71020_Group11/PolygonChecker/build/_deps/googletest-build/cmake_install.cmake",
+		"/Users/enzonj/Documents/Github Class/CSCN71020_P1/CSCN71020_Group11/PolygonChecker/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"/Users/enzonj/Documents/Github Class/CSCN71020_P1/CSCN71020_Group11/PolygonChecker/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

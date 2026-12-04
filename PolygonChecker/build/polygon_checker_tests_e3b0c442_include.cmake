@@ -1,0 +1,5 @@
+if(EXISTS "/Users/enzonj/Documents/Github Class/CSCN71020_P1/CSCN71020_Group11/PolygonChecker/build/polygon_checker_tests_e3b0c442_tests.cmake")
+  include("/Users/enzonj/Documents/Github Class/CSCN71020_P1/CSCN71020_Group11/PolygonChecker/build/polygon_checker_tests_e3b0c442_tests.cmake")
+else()
+  add_test(polygon_checker_tests_NOT_BUILT polygon_checker_tests_NOT_BUILT)
+endif()
